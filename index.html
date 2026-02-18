@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>REST API Data Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>User Dashboard</h1>
+</header>
+
+<main class="container">
+
+    <!-- Controls -->
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by name...">
+
+        <select id="sortSelect">
+            <option value="">Sort By</option>
+            <option value="name">Name</option>
+            <option value="email">Email</option>
+        </select>
+    </div>
+
+    <!-- Error -->
+    <p id="errorMsg" class="error"></p>
+
+    <!-- User List -->
+    <div id="userList" class="grid"></div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+        <button id="prevBtn">Previous</button>
+        <span id="pageInfo"></span>
+        <button id="nextBtn">Next</button>
+    </div>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
